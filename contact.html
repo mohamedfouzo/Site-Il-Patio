@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Contactez le restaurant IL-PATIO à Nantes.">
+        <title>Contact | IL-PATIO</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+            IL-Patio
+            </div>
+
+            <nav class="links">
+                <a href="index.html">Acceuil</a>
+                <a href="menu.html">Menu</a>
+                <a href="a-propos.html">A propos</a>
+                <a href="contact.html" class="active"
+           aria-current="page">Contacts</a>
+            </nav>
+        </header>
+
+        <main class="contact-page">
+            <section class="about-intro">
+                <h1>Contactez-nous</h1>
+                <p>Une question importante ou une demande?<br>
+                    Notre equipe est a votre ecoute
+                </p>
+            </section>
+
+            <section class="contact-contenair">
+                <div class="formulaire">
+                    <form action="https://formspree.io/f/myejyyjk" method="POST">
+                        <h2>Envoyez-nous un message</h2>
+                        <div class="form-group">
+                            <label for="yourname">Nom complet</label>
+                            <input type="text" name="yourname" id="yourname" placeholder="Votre nom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" name="Name" id="email"  placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      placeholder="Votre message..."
+                                      required></textarea>
+                        </div>
+
+                        <button class="button" type="submit">Envoyer le message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+
+                    <h2>Nos coordonnées</h2>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h3>Adresse</h3>
+                            <p>Nantes, France</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h3>Téléphone</h3>
+                            <p>
+                                <a href="tel:+33152487596">+33 1 52 48 75 96</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:restoilpatio@mail.fr">restoilpatio@mail.fr</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="contact-description">
+                        Nous serons ravis de répondre à vos
+                        questions et de vous accueillir
+                        chez IL-PATIO.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <h2 class="h2-resto">IL-PATIO</h2>
+                    <p class="footer-description">
+                    Une cuisine qui rassemble.
+                    </p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="h3-footer">Contact</h3>
+                    <p>Nantes, France</p>
+                    <p>+33 152487596</p>
+                    <p>restoilpatio@mail.fr</p>
+                </div>
+
+                <div class="footer-navigation">
+                    <h3 class="h3-footer">Navigation</h3>
+                    <a href="accueil.html">Accueil</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="a-propos.html">A propos</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 IL-PATIO — Tous droits réservés.</p>
+            </div>
+        </footer>
+    </body>
+</html>
